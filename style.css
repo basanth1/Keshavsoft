@@ -1,0 +1,123 @@
+/* ===== General Reset & Typography ===== */
+body {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f9f9fb;
+  color: #333;
+}
+
+h1, h2, h3, h4, h5 {
+  font-weight: 600;
+  color: #222;
+}
+
+/* Smooth transitions for all elements */
+* {
+  transition: all 0.3s ease-in-out;
+}
+
+/* ===== Navbar Styling ===== */
+.navbar {
+  background: #ffffff;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.05);
+}
+
+.navbar .nav-link {
+  font-weight: 500;
+  color: #444 !important;
+  margin-right: 1rem;
+}
+
+.navbar .nav-link:hover {
+  color: #0d6efd !important; /* Bootstrap primary */
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  background: linear-gradient(rgba(13,110,253,0.85), rgba(13,110,253,0.85)), url('https://picsum.photos/1600/800') center/cover no-repeat;
+  color: white;
+  padding: 6rem 2rem;
+  text-align: center;
+  border-radius: 0 0 2rem 2rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+}
+
+.hero .btn {
+  padding: 0.75rem 2rem;
+  border-radius: 30px;
+  font-size: 1.1rem;
+}
+
+/* ===== Cards ===== */
+.card {
+  border: none;
+  border-radius: 1rem;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.08);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 8px 18px rgba(0,0,0,0.12);
+}
+
+/* ===== Forms ===== */
+form {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+}
+
+form .form-control {
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+}
+
+form .btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #0d6efd;
+  color: white;
+  padding: 2rem 0;
+  text-align: center;
+  margin-top: 3rem;
+  border-radius: 2rem 2rem 0 0;
+}
+
+footer a {
+  color: #ffffffcc;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #fff;
+}
+
+/* ===== Utility Enhancements ===== */
+.section-padding {
+  padding: 4rem 2rem;
+}
+
+.text-gradient {
+  background: linear-gradient(45deg, #0d6efd, #6610f2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.shadow-hover:hover {
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15) !important;
+}
